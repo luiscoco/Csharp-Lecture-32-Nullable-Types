@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\bin\Debug\net10.0\05-NullableReferenceTypeString.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\bin\Debug\net10.0\05-NullableReferenceTypeString.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\bin\Debug\net10.0\05-NullableReferenceTypeString.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\bin\Debug\net10.0\05-NullableReferenceTypeString.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\bin\Debug\net10.0\05-NullableReferenceTypeString.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\refint\05-NullableReferenceTypeString.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\05-NullableReferenceTypeString.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\05-NullableReferenceTypeString\obj\Debug\net10.0\ref\05-NullableReferenceTypeString.dll

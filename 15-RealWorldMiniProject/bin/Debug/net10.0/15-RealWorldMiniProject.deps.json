@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "15-RealWorldMiniProject/1.0.0": {
+        "runtime": {
+          "15-RealWorldMiniProject.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "15-RealWorldMiniProject/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

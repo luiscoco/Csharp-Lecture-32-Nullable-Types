@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\bin\Debug\net10.0\04-NullCoalescingDefaultValue.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\bin\Debug\net10.0\04-NullCoalescingDefaultValue.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\bin\Debug\net10.0\04-NullCoalescingDefaultValue.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\bin\Debug\net10.0\04-NullCoalescingDefaultValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\bin\Debug\net10.0\04-NullCoalescingDefaultValue.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\refint\04-NullCoalescingDefaultValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\04-NullCoalescingDefaultValue.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\04-NullCoalescingDefaultValue\obj\Debug\net10.0\ref\04-NullCoalescingDefaultValue.dll

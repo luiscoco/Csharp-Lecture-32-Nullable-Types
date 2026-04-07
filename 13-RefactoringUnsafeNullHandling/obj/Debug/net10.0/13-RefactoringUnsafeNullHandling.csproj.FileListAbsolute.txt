@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\bin\Debug\net10.0\13-RefactoringUnsafeNullHandling.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\bin\Debug\net10.0\13-RefactoringUnsafeNullHandling.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\bin\Debug\net10.0\13-RefactoringUnsafeNullHandling.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\bin\Debug\net10.0\13-RefactoringUnsafeNullHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\bin\Debug\net10.0\13-RefactoringUnsafeNullHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\refint\13-RefactoringUnsafeNullHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\13-RefactoringUnsafeNullHandling.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\13-RefactoringUnsafeNullHandling\obj\Debug\net10.0\ref\13-RefactoringUnsafeNullHandling.dll

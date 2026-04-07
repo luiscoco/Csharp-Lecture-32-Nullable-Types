@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\bin\Debug\net10.0\10-PreferChecksOverNullForgiving.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\bin\Debug\net10.0\10-PreferChecksOverNullForgiving.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\bin\Debug\net10.0\10-PreferChecksOverNullForgiving.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\bin\Debug\net10.0\10-PreferChecksOverNullForgiving.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\bin\Debug\net10.0\10-PreferChecksOverNullForgiving.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\refint\10-PreferChecksOverNullForgiving.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\10-PreferChecksOverNullForgiving.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\10-PreferChecksOverNullForgiving\obj\Debug\net10.0\ref\10-PreferChecksOverNullForgiving.dll

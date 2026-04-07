@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\bin\Debug\net10.0\09-NullForgivingOperator.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\bin\Debug\net10.0\09-NullForgivingOperator.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\bin\Debug\net10.0\09-NullForgivingOperator.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\bin\Debug\net10.0\09-NullForgivingOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\bin\Debug\net10.0\09-NullForgivingOperator.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\refint\09-NullForgivingOperator.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\09-NullForgivingOperator.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\09-NullForgivingOperator\obj\Debug\net10.0\ref\09-NullForgivingOperator.dll

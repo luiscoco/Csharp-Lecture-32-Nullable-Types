@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\bin\Debug\net10.0\06-ValueTypesVsReferenceTypes.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\bin\Debug\net10.0\06-ValueTypesVsReferenceTypes.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\bin\Debug\net10.0\06-ValueTypesVsReferenceTypes.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\bin\Debug\net10.0\06-ValueTypesVsReferenceTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\bin\Debug\net10.0\06-ValueTypesVsReferenceTypes.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\refint\06-ValueTypesVsReferenceTypes.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\06-ValueTypesVsReferenceTypes.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\06-ValueTypesVsReferenceTypes\obj\Debug\net10.0\ref\06-ValueTypesVsReferenceTypes.dll

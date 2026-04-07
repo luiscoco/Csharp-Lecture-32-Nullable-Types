@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\bin\Debug\net10.0\03-HasValueAndValue.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\bin\Debug\net10.0\03-HasValueAndValue.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\bin\Debug\net10.0\03-HasValueAndValue.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\bin\Debug\net10.0\03-HasValueAndValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\bin\Debug\net10.0\03-HasValueAndValue.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\refint\03-HasValueAndValue.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\03-HasValueAndValue.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\03-HasValueAndValue\obj\Debug\net10.0\ref\03-HasValueAndValue.dll

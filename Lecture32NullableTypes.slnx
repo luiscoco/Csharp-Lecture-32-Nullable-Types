@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="01-BasicNullableValueType/01-BasicNullableValueType.csproj" />
+  <Project Path="02-IntQuestionAndNullableOfInt/02-IntQuestionAndNullableOfInt.csproj" />
+  <Project Path="03-HasValueAndValue/03-HasValueAndValue.csproj" />
+  <Project Path="04-NullCoalescingDefaultValue/04-NullCoalescingDefaultValue.csproj" />
+  <Project Path="05-NullableReferenceTypeString/05-NullableReferenceTypeString.csproj" />
+  <Project Path="06-ValueTypesVsReferenceTypes/06-ValueTypesVsReferenceTypes.csproj" />
+  <Project Path="07-SafeNullableInputHandling/07-SafeNullableInputHandling.csproj" />
+  <Project Path="08-NullCoalescingWithNullableString/08-NullCoalescingWithNullableString.csproj" />
+  <Project Path="09-NullForgivingOperator/09-NullForgivingOperator.csproj" />
+  <Project Path="10-PreferChecksOverNullForgiving/10-PreferChecksOverNullForgiving.csproj" />
+  <Project Path="11-OptionalDataModel/11-OptionalDataModel.csproj" />
+  <Project Path="12-FindTheBugExercise/12-FindTheBugExercise.csproj" />
+  <Project Path="13-RefactoringUnsafeNullHandling/13-RefactoringUnsafeNullHandling.csproj" />
+  <Project Path="14-InterviewStyleExplanation/14-InterviewStyleExplanation.csproj" />
+  <Project Path="15-RealWorldMiniProject/15-RealWorldMiniProject.csproj" />
+</Solution>

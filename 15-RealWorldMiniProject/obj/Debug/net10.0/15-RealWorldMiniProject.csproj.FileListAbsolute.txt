@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\bin\Debug\net10.0\15-RealWorldMiniProject.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\bin\Debug\net10.0\15-RealWorldMiniProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\bin\Debug\net10.0\15-RealWorldMiniProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\bin\Debug\net10.0\15-RealWorldMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\bin\Debug\net10.0\15-RealWorldMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\refint\15-RealWorldMiniProject.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\15-RealWorldMiniProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\15-RealWorldMiniProject\obj\Debug\net10.0\ref\15-RealWorldMiniProject.dll

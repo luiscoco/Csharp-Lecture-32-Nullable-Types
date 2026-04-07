@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\bin\Debug\net10.0\01-BasicNullableValueType.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\bin\Debug\net10.0\01-BasicNullableValueType.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\bin\Debug\net10.0\01-BasicNullableValueType.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\bin\Debug\net10.0\01-BasicNullableValueType.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\bin\Debug\net10.0\01-BasicNullableValueType.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\refint\01-BasicNullableValueType.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\01-BasicNullableValueType.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\01-BasicNullableValueType\obj\Debug\net10.0\ref\01-BasicNullableValueType.dll

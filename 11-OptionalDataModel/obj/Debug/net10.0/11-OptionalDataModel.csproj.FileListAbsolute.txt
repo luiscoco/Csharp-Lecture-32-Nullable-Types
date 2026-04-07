@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\bin\Debug\net10.0\11-OptionalDataModel.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\bin\Debug\net10.0\11-OptionalDataModel.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\bin\Debug\net10.0\11-OptionalDataModel.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\bin\Debug\net10.0\11-OptionalDataModel.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\bin\Debug\net10.0\11-OptionalDataModel.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\refint\11-OptionalDataModel.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\11-OptionalDataModel.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\11-OptionalDataModel\obj\Debug\net10.0\ref\11-OptionalDataModel.dll

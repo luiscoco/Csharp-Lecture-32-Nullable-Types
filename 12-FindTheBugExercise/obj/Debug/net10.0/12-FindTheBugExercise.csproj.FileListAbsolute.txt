@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\bin\Debug\net10.0\12-FindTheBugExercise.exe
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\bin\Debug\net10.0\12-FindTheBugExercise.deps.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\bin\Debug\net10.0\12-FindTheBugExercise.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\bin\Debug\net10.0\12-FindTheBugExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\bin\Debug\net10.0\12-FindTheBugExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\refint\12-FindTheBugExercise.dll
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.pdb
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\12-FindTheBugExercise.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 32 Nullable Types\12-FindTheBugExercise\obj\Debug\net10.0\ref\12-FindTheBugExercise.dll
